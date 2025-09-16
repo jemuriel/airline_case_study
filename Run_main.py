@@ -19,6 +19,8 @@ MAIN_PATH = r"D:\RTIO_case_study_2"
 # Run from terminal ----------------------------------------------------------
 # To run the single mip minimising the overtime penalties:
 # python Run_main.py --solver mip --mip-engine xpress
+# python Run_main.py --solver mip --mip-engine xpress --min-employees
+
 
 # To run the lexicographic model minimising penalties + wor balance
 # python Run_main.py --solver mip --mip-engine xpress --balance-hours
